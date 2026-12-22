@@ -8,6 +8,11 @@ baseurl: ""
  
 # Markdown
 markdown: kramdown
+
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
  
 # Files excluded from the generated website
 exclude:

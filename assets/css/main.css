@@ -572,3 +572,60 @@ body {
 .post-category {
   color: #245c3a;
 }
+
+/* =========================================
+   TUTORIAL CODE BLOCKS
+========================================= */
+ 
+/* Code block containers */
+ 
+.page-content .highlighter-rouge,
+.page-content .highlight,
+.page-content pre {
+  background: #f4f6f4;
+  border-radius: 6px;
+}
+ 
+/* Code block formatting */
+ 
+.page-content pre {
+  margin: 25px 0;
+  padding: 20px;
+ 
+  border: 1px solid #e2e8e2;
+ 
+  overflow-x: auto;
+ 
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 13px;
+  line-height: 1.7;
+ 
+  tab-size: 2;
+}
+ 
+/* Code text */
+ 
+.page-content pre code {
+  display: block;
+ 
+  padding: 0;
+  margin: 0;
+ 
+  background: transparent;
+  border: none;
+ 
+  font-family: inherit;
+  font-size: inherit;
+}
+ 
+/* Inline code */
+ 
+.page-content :not(pre) > code {
+  padding: 2px 5px;
+ 
+  background: #edf2ed;
+  border-radius: 3px;
+ 
+  color: #245c3a;
+  font-size: 0.9em;
+}
