@@ -1,0 +1,269 @@
+ .github/CONTRIBUTING.md                            |     23 [31m-[m
+ .github/ISSUE_TEMPLATE/bug_report.yml              |     94 [31m-[m
+ .github/ISSUE_TEMPLATE/config.yml                  |      5 [31m-[m
+ .github/ISSUE_TEMPLATE/documentation.yml           |     25 [31m-[m
+ .github/PULL_REQUEST_TEMPLATE.md                   |     30 [31m-[m
+ .github/workflows/bad-pr.yml                       |     34 [31m-[m
+ .github/workflows/build.yml                        |     47 [31m-[m
+ .gitignore                                         |     32 [31m-[m
+ Gemfile                                            |      4 [32m+[m[31m-[m
+ Gemfile.lock                                       |    287 [32m+[m
+ LICENSE                                            |     21 [31m-[m
+ Rakefile                                           |    212 [31m-[m
+ _config.yml                                        |    363 [32m+[m[31m-[m
+ _data/navigation.yml                               |     12 [31m-[m
+ _data/ui-text.yml                                  |   2185 [31m-[m
+ _includes/analytics-providers/custom.html          |      3 [31m-[m
+ _includes/analytics-providers/google-gtag.html     |      9 [31m-[m
+ .../analytics-providers/google-universal.html      |      7 [31m-[m
+ _includes/analytics-providers/google.html          |     14 [31m-[m
+ _includes/analytics-providers/swetrix.html         |     15 [31m-[m
+ _includes/analytics.html                           |     16 [31m-[m
+ _includes/archive-single.html                      |     31 [31m-[m
+ _includes/author-profile-custom-links.html         |      7 [31m-[m
+ _includes/author-profile.html                      |    247 [31m-[m
+ _includes/before-related.html                      |      0
+ _includes/breadcrumbs.html                         |     41 [31m-[m
+ _includes/category-list.html                       |     20 [31m-[m
+ _includes/comment.html                             |     22 [31m-[m
+ _includes/comments-providers/custom.html           |      3 [31m-[m
+ _includes/comments-providers/custom_scripts.html   |      3 [31m-[m
+ _includes/comments-providers/discourse.html        |     13 [31m-[m
+ _includes/comments-providers/disqus.html           |     15 [31m-[m
+ _includes/comments-providers/facebook.html         |      8 [31m-[m
+ _includes/comments-providers/giscus.html           |     34 [31m-[m
+ _includes/comments-providers/scripts.html          |     21 [31m-[m
+ _includes/comments-providers/staticman.html        |     41 [31m-[m
+ _includes/comments-providers/staticman_v2.html     |     41 [31m-[m
+ _includes/comments-providers/utterances.html       |     21 [31m-[m
+ _includes/comments.html                            |    181 [31m-[m
+ _includes/copyright.html                           |      7 [31m-[m
+ _includes/copyright.js                             |      7 [31m-[m
+ _includes/documents-collection.html                |     14 [31m-[m
+ _includes/feature_row                              |     42 [31m-[m
+ _includes/figure                                   |     11 [31m-[m
+ _includes/footer.html                              |     27 [31m-[m
+ _includes/footer/custom.html                       |      5 [31m-[m
+ _includes/gallery                                  |     35 [31m-[m
+ _includes/group-by-array                           |     47 [31m-[m
+ _includes/head.html                                |     29 [31m-[m
+ _includes/head/custom.html                         |      7 [31m-[m
+ _includes/masthead.html                            |     40 [31m-[m
+ _includes/nav_list                                 |     28 [31m-[m
+ _includes/page__date.html                          |      7 [31m-[m
+ _includes/page__hero.html                          |     54 [31m-[m
+ _includes/page__hero_video.html                    |      2 [31m-[m
+ _includes/page__meta.html                          |     32 [31m-[m
+ _includes/page__related.html                       |     12 [31m-[m
+ _includes/page__taxonomy.html                      |     10 [31m-[m
+ _includes/paginator-v1.html                        |     71 [31m-[m
+ _includes/paginator-v2.html                        |     69 [31m-[m
+ _includes/paginator.html                           |      8 [31m-[m
+ _includes/post_pagination.html                     |     15 [31m-[m
+ _includes/posts-category.html                      |      5 [31m-[m
+ _includes/posts-tag.html                           |      5 [31m-[m
+ _includes/posts-taxonomy.html                      |     38 [31m-[m
+ _includes/schema.html                              |     16 [31m-[m
+ _includes/scripts.html                             |     29 [31m-[m
+ _includes/search/algolia-search-scripts.html       |     83 [31m-[m
+ _includes/search/google-search-scripts.html        |     30 [31m-[m
+ _includes/search/lunr-search-scripts.html          |     11 [31m-[m
+ _includes/search/search_form.html                  |     27 [31m-[m
+ _includes/seo.html                                 |    152 [31m-[m
+ _includes/sidebar-custom.html                      |      0
+ _includes/sidebar.html                             |     21 [31m-[m
+ _includes/skip-links.html                          |      8 [31m-[m
+ _includes/social-share.html                        |     20 [31m-[m
+ _includes/tag-list.html                            |     20 [31m-[m
+ _includes/toc                                      |      8 [31m-[m
+ _includes/toc.html                                 |    189 [31m-[m
+ _includes/video                                    |     24 [31m-[m
+ _layouts/archive-taxonomy.html                     |     30 [31m-[m
+ _layouts/archive.html                              |     27 [31m-[m
+ _layouts/categories.html                           |      8 [31m-[m
+ _layouts/category.html                             |     11 [31m-[m
+ _layouts/collection.html                           |     11 [31m-[m
+ _layouts/compress.html                             |     10 [31m-[m
+ _layouts/default.html                              |     75 [32m+[m[31m-[m
+ _layouts/home.html                                 |     21 [31m-[m
+ _layouts/old_default.html                          |     37 [31m-[m
+ _layouts/page.html                                 |     15 [32m+[m
+ _layouts/post.html                                 |     35 [32m+[m
+ _layouts/posts.html                                |     31 [31m-[m
+ _layouts/search.html                               |     43 [31m-[m
+ _layouts/single.html                               |     88 [31m-[m
+ _layouts/splash.html                               |     23 [31m-[m
+ _layouts/tag.html                                  |     11 [31m-[m
+ _layouts/tags.html                                 |      8 [31m-[m
+ _news-and-dataviz/example1.md                      |      9 [31m-[m
+ _news-and-dataviz/example2.md                      |      9 [31m-[m
+ _pages/404.md                                      |     26 [31m-[m
+ _pages/about.md                                    |     16 [31m-[m
+ _pages/archive.md                                  |      8 [31m-[m
+ _pages/ceevee.md                                   |     71 [31m-[m
+ _pages/posts.md                                    |      9 [31m-[m
+ _pages/projects.md                                 |      8 [31m-[m
+ _pages/pubs.md                                     |     27 [31m-[m
+ _posts/2025-26-11-tutorial1.md                     |     24 [31m-[m
+ _posts/2026-03-10-example2.md                      |     24 [31m-[m
+ _posts/2026-12-22-test_post.md                     |     32 [32m+[m
+ _posts/2026-13-03-clouds.md                        |    118 [31m-[m
+ _pubs/example1.md                                  |      9 [31m-[m
+ _pubs/example2.md                                  |      9 [31m-[m
+ _sass/minimal-mistakes.scss                        |     37 [31m-[m
+ _sass/minimal-mistakes/_animations.scss            |     21 [31m-[m
+ _sass/minimal-mistakes/_archive.scss               |    431 [31m-[m
+ _sass/minimal-mistakes/_base.scss                  |    341 [31m-[m
+ _sass/minimal-mistakes/_buttons.scss               |    101 [31m-[m
+ _sass/minimal-mistakes/_copyright.scss             |      7 [31m-[m
+ _sass/minimal-mistakes/_custom.scss                |     11 [31m-[m
+ _sass/minimal-mistakes/_footer.scss                |     83 [31m-[m
+ _sass/minimal-mistakes/_forms.scss                 |    348 [31m-[m
+ _sass/minimal-mistakes/_masthead.scss              |     91 [31m-[m
+ _sass/minimal-mistakes/_mixins.scss                |     92 [31m-[m
+ _sass/minimal-mistakes/_navigation.scss            |    571 [31m-[m
+ _sass/minimal-mistakes/_notices.scss               |    115 [31m-[m
+ _sass/minimal-mistakes/_page.scss                  |    567 [31m-[m
+ _sass/minimal-mistakes/_print.scss                 |    252 [31m-[m
+ _sass/minimal-mistakes/_reset.scss                 |    184 [31m-[m
+ _sass/minimal-mistakes/_search.scss                |    129 [31m-[m
+ _sass/minimal-mistakes/_sidebar.scss               |    349 [31m-[m
+ _sass/minimal-mistakes/_syntax.scss                |    329 [31m-[m
+ _sass/minimal-mistakes/_tables.scss                |     39 [31m-[m
+ _sass/minimal-mistakes/_utilities.scss             |    582 [31m-[m
+ _sass/minimal-mistakes/_variables.scss             |    217 [31m-[m
+ _sass/minimal-mistakes/skins/_air.scss             |     23 [31m-[m
+ _sass/minimal-mistakes/skins/_aqua.scss            |     34 [31m-[m
+ .../minimal-mistakes/skins/_catppuccin_latte.scss  |     93 [31m-[m
+ .../minimal-mistakes/skins/_catppuccin_mocha.scss  |    101 [31m-[m
+ _sass/minimal-mistakes/skins/_contrast.scss        |     52 [31m-[m
+ _sass/minimal-mistakes/skins/_custom.scss          |     23 [31m-[m
+ _sass/minimal-mistakes/skins/_dark.scss            |     30 [31m-[m
+ _sass/minimal-mistakes/skins/_default.scss         |      5 [31m-[m
+ _sass/minimal-mistakes/skins/_dirt.scss            |     33 [31m-[m
+ _sass/minimal-mistakes/skins/_mint.scss            |     24 [31m-[m
+ _sass/minimal-mistakes/skins/_neon.scss            |     63 [31m-[m
+ _sass/minimal-mistakes/skins/_plum.scss            |     70 [31m-[m
+ _sass/minimal-mistakes/skins/_sunrise.scss         |     49 [31m-[m
+ .../vendor/breakpoint/_breakpoint.scss             |    114 [31m-[m
+ .../vendor/breakpoint/_context.scss                |     95 [31m-[m
+ .../vendor/breakpoint/_helpers.scss                |    151 [31m-[m
+ .../vendor/breakpoint/_legacy-settings.scss        |     50 [31m-[m
+ .../vendor/breakpoint/_no-query.scss               |     15 [31m-[m
+ .../vendor/breakpoint/_parsers.scss                |    215 [31m-[m
+ .../vendor/breakpoint/_respond-to.scss             |     82 [31m-[m
+ .../vendor/breakpoint/_settings.scss               |     71 [31m-[m
+ .../vendor/breakpoint/parsers/_double.scss         |     33 [31m-[m
+ .../vendor/breakpoint/parsers/_query.scss          |     82 [31m-[m
+ .../vendor/breakpoint/parsers/_resolution.scss     |     31 [31m-[m
+ .../vendor/breakpoint/parsers/_single.scss         |     26 [31m-[m
+ .../vendor/breakpoint/parsers/_triple.scss         |     36 [31m-[m
+ .../breakpoint/parsers/double/_default-pair.scss   |     21 [31m-[m
+ .../vendor/breakpoint/parsers/double/_default.scss |     22 [31m-[m
+ .../breakpoint/parsers/double/_double-string.scss  |     22 [31m-[m
+ .../breakpoint/parsers/resolution/_resolution.scss |     60 [31m-[m
+ .../vendor/breakpoint/parsers/single/_default.scss |     13 [31m-[m
+ .../vendor/breakpoint/parsers/triple/_default.scss |     18 [31m-[m
+ .../vendor/magnific-popup/_magnific-popup.scss     |    649 [31m-[m
+ .../vendor/magnific-popup/_settings.scss           |     46 [31m-[m
+ _sass/minimal-mistakes/vendor/susy/_su.scss        |      4 [31m-[m
+ .../minimal-mistakes/vendor/susy/_susy-prefix.scss |     13 [31m-[m
+ _sass/minimal-mistakes/vendor/susy/_susy.scss      |      5 [31m-[m
+ .../vendor/susy/plugins/_svg-grid.scss             |      5 [31m-[m
+ .../vendor/susy/plugins/svg-grid/_prefix.scss      |      7 [31m-[m
+ .../vendor/susy/plugins/svg-grid/_svg-api.scss     |    114 [31m-[m
+ .../susy/plugins/svg-grid/_svg-grid-math.scss      |     67 [31m-[m
+ .../susy/plugins/svg-grid/_svg-settings.scss       |     14 [31m-[m
+ .../susy/plugins/svg-grid/_svg-unprefix.scss       |     18 [31m-[m
+ .../susy/plugins/svg-grid/_svg-utilities.scss      |    133 [31m-[m
+ _sass/minimal-mistakes/vendor/susy/susy/_api.scss  |    318 [31m-[m
+ .../vendor/susy/susy/_normalize.scss               |    261 [31m-[m
+ .../minimal-mistakes/vendor/susy/susy/_parse.scss  |    163 [31m-[m
+ .../vendor/susy/susy/_settings.scss                |    329 [31m-[m
+ .../vendor/susy/susy/_su-math.scss                 |    441 [31m-[m
+ .../vendor/susy/susy/_su-validate.scss             |    213 [31m-[m
+ .../vendor/susy/susy/_syntax-helpers.scss          |    191 [31m-[m
+ .../vendor/susy/susy/_unprefix.scss                |     56 [31m-[m
+ .../vendor/susy/susy/_utilities.scss               |    167 [31m-[m
+ _site/about/index.html                             |     70 [32m+[m
+ _site/assets/css/main.css                          |    574 [32m+[m
+ _site/assets/css/old_main.css                      |    162 [32m+[m
+ _site/assets/css/style.css                         |   2883 [32m+[m
+ _site/assets/data/cv/Isaac_Reynolds.pdf            |    Bin [31m0[m -> [32m137140[m bytes
+ _site/assets/data/wordcloud/thesis.txt             |    974 [32m+[m
+ _site/assets/fonts/CascadiaCode.woff2              |    Bin [31m0[m -> [32m218824[m bytes
+ _site/assets/fonts/CascadiaCodeItalic.woff2        |    Bin [31m0[m -> [32m159760[m bytes
+ _site/assets/fonts/CascadiaCodeNF.woff2            |    Bin [31m0[m -> [32m986028[m bytes
+ _site/assets/fonts/CascadiaCodeNFItalic.woff2      |    Bin [31m0[m -> [32m929896[m bytes
+ _site/assets/fonts/CascadiaCodePL.woff2            |    Bin [31m0[m -> [32m230784[m bytes
+ _site/assets/fonts/CascadiaCodePLItalic.woff2      |    Bin [31m0[m -> [32m171768[m bytes
+ _site/assets/fonts/CascadiaMono.woff2              |    Bin [31m0[m -> [32m210484[m bytes
+ _site/assets/fonts/CascadiaMonoItalic.woff2        |    Bin [31m0[m -> [32m153708[m bytes
+ _site/assets/fonts/CascadiaMonoNF.woff2            |    Bin [31m0[m -> [32m976460[m bytes
+ _site/assets/fonts/CascadiaMonoNFItalic.woff2      |    Bin [31m0[m -> [32m923092[m bytes
+ _site/assets/fonts/CascadiaMonoPL.woff2            |    Bin [31m0[m -> [32m222180[m bytes
+ _site/assets/fonts/CascadiaMonoPLItalic.woff2      |    Bin [31m0[m -> [32m165308[m bytes
+ _site/assets/images/core/DSC00792_small2.png       |    Bin [31m0[m -> [32m221062[m bytes
+ _site/assets/images/headers/network_header.png     |    Bin [31m0[m -> [32m640334[m bytes
+ .../images/headers/network_header_transparent.png  |    Bin [31m0[m -> [32m824261[m bytes
+ .../assets/images/headers/network_header_white.png |    Bin [31m0[m -> [32m635890[m bytes
+ _site/assets/images/wordcloud/wordcloud_thesis.png |    Bin [31m0[m -> [32m565562[m bytes
+ .../assets/images/wordcloud/wordcloud_thesis2.png  |    Bin [31m0[m -> [32m814263[m bytes
+ .../images/wordcloud/wordcloud_thesis_early.png    |    Bin [31m0[m -> [32m143908[m bytes
+ .../images/wordcloud/wordcloud_thesis_longgg.png   |    Bin [31m0[m -> [32m294428[m bytes
+ .../wordcloud/wordcloud_thesis_longgg_noblur.png   |    Bin [31m0[m -> [32m270703[m bytes
+ _site/assets/js/gel.js                             |    132 [32m+[m
+ _site/assets/js/lunr/lunr-en.js                    |     69 [32m+[m
+ _site/assets/js/lunr/lunr-gr.js                    |    522 [32m+[m
+ _site/assets/js/lunr/lunr-store.js                 |      7 [32m+[m
+ _site/assets/js/lunr/lunr.js                       |   3475 [32m+[m
+ _site/assets/js/lunr/lunr.min.js                   |      6 [32m+[m
+ _site/assets/js/main.js                            |     45 [32m+[m
+ _site/assets/js/plugins/gumshoe.js                 |    484 [32m+[m
+ .../js/plugins/jquery.ba-throttle-debounce.js      |    252 [32m+[m
+ _site/assets/js/plugins/jquery.fitvids.js          |     82 [32m+[m
+ .../assets/js/plugins/jquery.greedy-navigation.js  |    132 [32m+[m
+ _site/assets/js/plugins/jquery.magnific-popup.js   |   1860 [32m+[m
+ _site/assets/js/plugins/smooth-scroll.js           |    650 [32m+[m
+ _site/assets/js/vendor/jquery/jquery-3.6.0.js      |  10881 [32m++[m
+ .../tutorials/data/wgcna/abundance_sample.tsv      |   2001 [32m+[m
+ .../tutorials/data/wgcna/vsd_sample.tsv            |   2001 [32m+[m
+ .../tutorials/data/wgcna/vsd_varuna.csv            | 100826 [32m++++++++++++++++++[m
+ .../tutorials/differential_expression.Rmd          |      0
+ .../content_under_construction/tutorials/wgcna.Rmd |    193 [32m+[m
+ _site/cv/index.html                                |     79 [32m+[m
+ _site/index.html                                   |     59 [32m+[m
+ _site/notes/index.html                             |     84 [32m+[m
+ _site/publications/index.html                      |     57 [32m+[m
+ _site/research/index.html                          |     81 [32m+[m
+ _site/tutorials/2026/12/22/test_post.html          |     94 [32m+[m
+ about.md                                           |     29 [32m+[m
+ assets/css/custom.css                              |    213 [31m-[m
+ assets/css/main.css                                |    574 [32m+[m
+ assets/css/main.scss                               |      9 [31m-[m
+ assets/css/old_main.css                            |    162 [32m+[m
+ assets/fonts/CascadiaCode.woff2                    |    Bin [31m0[m -> [32m218824[m bytes
+ assets/fonts/CascadiaCodeItalic.woff2              |    Bin [31m0[m -> [32m159760[m bytes
+ assets/fonts/CascadiaCodeNF.woff2                  |    Bin [31m0[m -> [32m986028[m bytes
+ assets/fonts/CascadiaCodeNFItalic.woff2            |    Bin [31m0[m -> [32m929896[m bytes
+ assets/fonts/CascadiaCodePL.woff2                  |    Bin [31m0[m -> [32m230784[m bytes
+ assets/fonts/CascadiaCodePLItalic.woff2            |    Bin [31m0[m -> [32m171768[m bytes
+ assets/fonts/CascadiaMono.woff2                    |    Bin [31m0[m -> [32m210484[m bytes
+ assets/fonts/CascadiaMonoItalic.woff2              |    Bin [31m0[m -> [32m153708[m bytes
+ assets/fonts/CascadiaMonoNF.woff2                  |    Bin [31m0[m -> [32m976460[m bytes
+ assets/fonts/CascadiaMonoNFItalic.woff2            |    Bin [31m0[m -> [32m923092[m bytes
+ assets/fonts/CascadiaMonoPL.woff2                  |    Bin [31m0[m -> [32m222180[m bytes
+ assets/fonts/CascadiaMonoPLItalic.woff2            |    Bin [31m0[m -> [32m165308[m bytes
+ assets/js/_main.js                                 |    234 [31m-[m
+ assets/js/gel.js                                   |    132 [32m+[m
+ assets/js/main.js                                  |     45 [32m+[m
+ assets/js/main.min.js                              |      8 [31m-[m
+ assets/js/main.min.js.map                          |      1 [31m-[m
+ cv.md                                              |     36 [32m+[m
+ index.html                                         |     32 [32m+[m[31m-[m
+ notes.html                                         |     44 [32m+[m
+ package.json                                       |     27 [31m-[m
+ publications.md                                    |     16 [32m+[m
+ research.md                                        |     38 [32m+[m
+ staticman.yml                                      |    104 [31m-[m
+ 268 files changed, 130261 insertions(+), 16381 deletions(-)
