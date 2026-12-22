@@ -1,0 +1,44 @@
+---
+layout: page
+title: Notes
+permalink: /notes/
+---
+
+<p class="notes-intro">
+  Thoughts, tutorials, and occasional notes on
+  biology, bioinformatics, and everything in between.
+</p>
+
+<div class="notes-list">
+
+  {% for post in site.posts %}
+
+    <article class="note-item">
+
+      <div class="note-meta">
+
+        <time datetime="{{ post.date | date: '%Y-%m-%d' }}">
+          {{ post.date | date: "%d %b %Y" }}
+        </time>
+
+        {% if post.category %}
+          <span>{{ post.category }}</span>
+        {% endif %}
+
+      </div>
+
+      <h2>
+        <a href="{{ post.url | relative_url }}">
+          {{ post.title }}
+        </a>
+      </h2>
+
+      {% if post.description %}
+        <p>{{ post.description }}</p>
+      {% endif %}
+
+    </article>
+
+  {% endfor %}
+
+</div>
