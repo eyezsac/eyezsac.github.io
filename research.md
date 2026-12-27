@@ -11,6 +11,8 @@ I use genomic, transcriptomic, and epigenomic approaches
 to investigate how plants regulate their responses to
 changing environmental conditions.
 
+You can read about some of my recent publications [here](publications.md)
+
 ## Plant responses to drought
 
 My doctoral research investigated drought responses in
