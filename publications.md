@@ -10,11 +10,8 @@ permalink: /publications/
 In my most recent paper, we paired whole-genome bisulphite sequencing (WGBS) and RNA-seq before and after drought in wheat landraces to map how DNA methylation shapes the drought response. We found that: 
 
 - Gene-body methylation is likely linked with high, transcriptionally stable expression across stress 
-
 - ROS1a glycosylases are implicated in targeted demethylation under drought
-
 - Differentially methylated regions (DMRs) mainly fall in intergenic regions and transposable elements
-
 - The ancient LTR retrotransposon RLX_famc9 is likely a drought-linked methylation target. We propose that it helps regulate stress-associated genes in _trans_ via siRNA precursors under control conditions, a response which is dampened by drought-induced hypermethylation, relieving their repression. 
 
 ### [Transcriptomic and co-expression network analyses on diverse wheat landraces identifies candidate master regulators of the response to early drought](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1212559/full)
@@ -23,7 +20,6 @@ In my most recent paper, we paired whole-genome bisulphite sequencing (WGBS) and
 Using wheat landraces we used RNA-Seq data to conduct differential expression and WGCNA-based analyses to explore how gene transcription changed before and after a drought event. We identified 2 promising candidate genes:
 
 - An drought-response activator that we identified as a dehydrin. We proposed that it may provide osmoprotectant benefits by acting as a molecular chaperone to proteins under drought
-
 - An unidentified drought-response repressor that we identified as a transcription factor which could act as a potential regulator of stomatal dynamics, as well as guard cell-localized genes involved in stomatal morphogenesis, and aquaporins involved in water transport. 
 
 ### [The Perennial Horse Gram (Macrotyloma axillare) Genome, Phylogeny, and Selection Across the Fabaceae](https://www.researchgate.net/profile/Xiaoping-Xu-7/publication/371564177_Genome-wide_high-throughput_chromosome_conformation_capture_analysis_reveals_hierarchical_chromatin_interactions_during_early_somatic_embryogenesis/links/64a50e70b9ed6874a5f9c2a7/Genome-wide-high-throughput-chromosome-conformation-capture-analysis-reveals-hierarchical-chromatin-interactions-during-early-somatic-embryogenesis.pdf#page=269)
